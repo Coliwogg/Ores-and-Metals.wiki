@@ -17,11 +17,9 @@ Welcome to the Ores and Metals Minecraft mod, an exciting addition inspired by t
 
 To install Ores and Metals, follow these steps:
 
-1. Download the latest release from [GitHub](https://github.com/Coliwogg/Ores-and-Metals/releases).
+1. Download the latest release from [GitHub](https://github.com/Coliwogg/Ores-and-Metals/releases) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ores-and-metals).
 2. Place the mod JAR file into your Minecraft mods folder.
 3. Launch Minecraft and enjoy your enhanced gameplay!
-
-For more detailed installation instructions, troubleshooting tips, and frequently asked questions, check out the [Installation Guide](installation.md).
 
 ## Documentation
 
