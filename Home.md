@@ -2,96 +2,94 @@
 
 ![header](https://i.imgur.com/fBhqGdJ.png)
 
-### This mod adds new ores, metals, tools, and armour inspired by the game RuneScape to Minecraft!
+## Overview
 
-The following ores are added:
+Welcome to the Ores and Metals Minecraft mod, an exciting addition inspired by the iconic game RuneScape! Dive into a world of new ores, metals, tools, and armor that enhance your Minecraft experience.
 
-* Tin Ore: Drops Raw Tin
-* Mithril Ore: Drops Raw Mithril
-* Adamantite Ore: Drops Raw Adamantite
-* Runite Ore: Drops Raw Runite
+### Features
 
-The following metals have been added:
+#### New Ores
+- **Tin Ore:** Drops Raw Tin
+- **Mithril Ore:** Drops Raw Mithril
+- **Adamantite Ore:** Drops Raw Adamantite
+- **Runite Ore:** Drops Raw Runite
 
-* Tin
-* Bronze
-* Steel
-* Mithril
-* Adamantite
-* Runite
+#### Added Metals
+- **Tin**
+- **Bronze**
+- **Steel**
+- **Mithril**
+- **Adamantite**
+- **Runite**
 
-Tools and armour can be crafted for the following metals:
+#### Crafting Options
+Tools and armor are available for the following metals:
+- **Bronze**
+- **Steel**
+- **Mithril**
+- **Adamantite**
+- **Runite**
 
-* Bronze
-* Steel
-* Mithril
-* Adamantite
-* Runite
+#### Power Levels
+- Bronze tools are slightly superior to Stone Tools, and Bronze Armor matches Chainmail Armor.
+- Steel tools and armor outclass their Iron counterparts.
+- Mithril tools and armor surpass Steel in performance.
+- Adamant tools and armor are just shy of Diamond-level strength.
+- Rune tools and armor fall slightly below Netherite's capabilities.
 
-Tools and armour can be crafted for the following metals:
+## Updates
 
-* Bronze Tools are slightly better than Stone Tools. Bronze Armour is about equal to Chainmail Armour.
-* Steel Tools and Armor are slightly better than Iron Tools and Armor.
-* Mithril Tools and Armor are slightly better than Steel Tools and Armor.
-* Adamant Tools and Armor are slightly below than Diamond Tools and Armor.
-* Rune Tools and Armor are slightly below than Netherite Tools and Armor.
+### Version 1.17.1-1.1.0
 
-## **Update: Version 1.17.1-1.1.0**
-
-### **Added Arrows!**
-* Bronze, Iron, Steel, Mithril, Adamant and Rune Arrows have all been added.
-* The damage multiplier for each arrow is configurable via configuration file ***oresandmetals-common.toml***.
+#### **Added Arrows!**
+- Introducing Bronze, Iron, Steel, Mithril, Adamant, and Rune Arrows.
+- Customize damage multipliers through the configuration file ***oresandmetals-common.toml.***
 
 ![arrows](https://i.imgur.com/pbpN21Y.png)
 
-## **Update: Version 1.17.1-1.2.0**
+### Version 1.17.1-1.2.0
 
-### **More Ores and Metals!**
+#### **More Ores and Metals!**
 
-This update brings 2 new types of metals to the mod. **Orikalkum** and **Necronium**.
+This update introduces two new metals, **Orikalkum** and **Necronium**, from RuneScape 3.
 
-These metals come from *RuneScape 3*.
+##### New Blocks:
+- Nether Drakolith Ore
+- Orichalcite Debris
+- Block of Raw Drakolith
+- Block of Orikalkum
+- End Phasmatite Ore
+- Necrite Debris
+- Block of Raw Phasmatite
+- Block of Necronium
 
-With these new metals, you can upgrade Rune tools and armor to be **more powerful than Netherite**.
+![New Blocks](https://i.imgur.com/eO5ZxVJ.png)
 
-### New Blocks:
-* Nether Drakolith Ore
-* Orichalcite Debris
-* Block of Raw Drakolith
-* Block of Orikalkum
-* End Phasmatite Ore
-* Necrite Debris
-* Block of Raw Phasmatite
-* Block of Necronium
+*Note:* Nether Drakolith Ore and Orichalcite Debris generate in The Nether, while End Phasmatite Ore and Necrite Debris generate in The End.
 
-![Nether Drakolith Ore, Orichalcite Debris, Block of Raw Drakolith, Block of Orikalkum, End Phasmatite Ore, Necrite Debris, Block of Raw Phasmatite, Block of Necronium](https://i.imgur.com/eO5ZxVJ.png)
+##### New Items:
+- Raw Drakolith
+- Orichalcite Scrap
+- Orikalkum Ingot
+- Raw Phasmatite
+- Necrite Scrap
+- Necronium Ingot
 
-**NOTE:** *Nether Drakolith Ore and Orichalcite Debris are generated in The Nether*.
+![New Items](https://i.imgur.com/qW8jjPh.png)
 
-**NOTE:** *End Phasmatite Ore and Necrite Debris are generated in The End*.
+##### New Tools:
+- Orikalkum Tools
+- Necronium Tools
 
-### New Items:
-* Raw Drakolith
-* Orichalcite Scrap
-* Orikalkum Ingot
-* Raw Phasmatite
-* Necrite Scrap
-* Necronium Ingot
- 
-![Raw Drakolith, Orichalcite Scrap, Orikalkum Ingot, Raw Phasmatite, Necrite Scrap, Necronium Ingot](https://i.imgur.com/qW8jjPh.png)
+![New Tools](https://i.imgur.com/IEEDrq1.png)
 
-### New Tools:
-* Orikalkum Tools
-* Necronium Tools
+##### New Armor:
+- Orikalkum Armor
+- Necronium Armor
 
-![Orikalkum Tools and Necronium Tools](https://i.imgur.com/IEEDrq1.png)
+![New Armor](https://i.imgur.com/5Lv0vKq.png)
 
-### New Armor:
-* Orikalkum Armor
-* Necronium Armor
+### Upgrading Options
 
-![Orikalkum Armor and Necronium Armor](https://i.imgur.com/5Lv0vKq.png)
-
-### Rune tools and armor can be smithed with an Orikalkum Ingot to be upgraded to Orikalkum tools and armor.
-
-### Orikalkum tools and armor can be smithed with an Necronium Ingot to be upgraded to Necronium tools and armor.
+- Rune tools and armor can be smithed with an Orikalkum Ingot for an upgrade to Orikalkum tools and armor.
+- Orikalkum tools and armor can be upgraded to Necronium tools and armor using a Necronium Ingot.
