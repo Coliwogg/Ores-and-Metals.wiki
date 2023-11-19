@@ -27,7 +27,7 @@ For more detailed installation instructions, troubleshooting tips, and frequentl
 
 Explore the full documentation for in-depth details on features, crafting recipes, and more:
 
-- [Blocks](ores.md)
+- [Blocks](https://github.com/Coliwogg/Ores-and-Metals/wiki/Blocks)
 - [Items](metals.md)
 - [Tools and Weapons](tools_and_weapons.md)
 - [Armor](armor.md)
