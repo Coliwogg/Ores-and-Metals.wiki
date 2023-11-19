@@ -28,8 +28,8 @@ For more detailed installation instructions, troubleshooting tips, and frequentl
 Explore the full documentation for in-depth details on features, crafting recipes, and more:
 
 - [Blocks](https://github.com/Coliwogg/Ores-and-Metals/wiki/Blocks)
-- [Items](metals.md)
-- [Tools and Weapons](tools_and_weapons.md)
-- [Armor](armor.md)
+- [Items](https://github.com/Coliwogg/Ores-and-Metals/wiki/Items)
+- [Tools and Weapons](https://github.com/Coliwogg/Ores-and-Metals/wiki/Tools-and-Weapons)
+- [Armor](https://github.com/Coliwogg/Ores-and-Metals/wiki/Armor)
 
 Happy mining and crafting with Ores and Metals!
