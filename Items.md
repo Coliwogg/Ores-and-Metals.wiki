@@ -29,6 +29,49 @@
 
 ## Crafting Recipes
 
+### Raw Bronze
+![Raw Bronze Recipe, one raw tin, one raw copper](https://i.imgur.com/hee1jIM.png)
+
+**Items Required (Recipe is Shapeless):**
+- 1 Raw Tin
+- 1 Raw Copper
+---
+
+### Raw Steel
+![Raw Steel Recipe, one raw iron, two coals](https://i.imgur.com/FcrPzzH.png)
+
+**Items Required (Recipe is Shapeless):**
+- 1 Raw Iron
+- 2 Coal (Charcoal works too)
+
+---
+### Mithril Ingot
+![Mithril Ingot Recipe, one mithril scrap, four coals](https://i.imgur.com/JI8NIoh.png)
+
+**Items Required (Recipe is Shapeless):**
+- 1 Mithril Scrap
+- 4 Coal (Charcoal works too)
+
+---
+
+### Adamantite Ingot
+![Adamantite Ingot Recipe, one adamantite scrap, six coals](https://i.imgur.com/5ET6kZl.png)
+
+**Items Required (Recipe is Shapeless):**
+- 1 Adamantite Scrap
+- 6 Coal (Charcoal works too)
+
+---
+
+### Runite Ingot
+![Runite Ingot Recipe, one runite scrap, eight coals](https://i.imgur.com/BO6Mk95.png)
+
+**Items Required (Recipe is Shapeless):**
+- 1 Runite Scrap
+- 8 Coal (Charcoal works too)
+
+---
+
 ### Orikalkum Upgrade Smithing Template
 
 ![Orikalkum Upgrade Smithing Template Recipe](https://i.imgur.com/Pb0fD5N.png)
